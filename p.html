@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Лаб. работа №1</title>
+<style>
+/* Задание 1 */
+.poem {
+    background-color: #ffffb3; /* светло-желтый фон */
+    padding: 20px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.red { color: red; }
+.green { color: green; }
+.blue { color: blue; }
+.bold { font-weight: bold; }
+.italic { font-style: italic; }
+.underline { text-decoration: underline; }
+.strikethrough { text-decoration: line-through; }
+
+/* Задание 2 */
+.marquee-container {
+    background-color: white;
+    overflow: hidden;
+    white-space: nowrap;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+.marquee-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 15s linear infinite;
+}
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+</style>
+</head>
+<body>
+
+<!-- Задание 1 -->
+<div class="poem">
+  <span class="red bold">С</span><span class="green italic underline">вет луны, таинственный и длинный,</span><br>
+  <span class="bold">Плачут <span class="blue bold">вербы</span>, шепчут <span class="green bold">тополя</span>.</span><br>
+  <span class="italic blue">Но никто <span class="underline">под</span> <span class="red">окрик</span> журавлиный</span><br>
+  <span class="blue bold">Не</span> <span class="red bold">разлюбит</span> отчие <span class="strikethrough">поля.</span><br>
+  <span class="green strikethrough">И теперь, когда вот новым светом</span><br>
+  <span class="italic blue">И моей коснулась</span> <span class="red">жизнь судьбы,</span><br>
+  <span class="red bold">Все равно</span> <span class="bold italic">остался я поэтом</span><br>
+  <span class="blue">Золотой</span> <span class="green">бревенчатой</span> <span class="blue">избы.</span><br>
+  <span class="bold">Сергей Есенин</span>
+</div>
+
+<!-- Задание 2 -->
+<div class="marquee-container">
+  <div class="marquee-text">
+    Эшенкулова Адэлина,ИСТ-5-22
+  </div>
+</div>
+
+</body>
+</html>
